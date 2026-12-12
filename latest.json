@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.66",
+    "version":  "1.0.68",
     "url":  "https://github.com/elqorsan1/GameRangerIPMonitor.exe/releases/latest/download/GameRangerIPMonitor.exe",
-    "sha256":  "b13d52a945640266bb1f82ed791d1602f6942820534003deaa27e7b1cb702124",
+    "sha256":  "38b83b01497c47ade0a4eb2296d650a63f47e4dd222f8fdfb0c9dffd73fd47c3",
     "mandatory":  true,
-    "notes":  "Full player table for any active license. Identity, Scripts, Lobby and VPN stay VIP."
+    "notes":  "The table now fills when the app is opened while already inside a room."
 }
