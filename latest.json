@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.70",
+    "version":  "1.0.71",
     "url":  "https://github.com/elqorsan1/GameRangerIPMonitor.exe/releases/latest/download/GameRangerIPMonitor.exe",
-    "sha256":  "56F95ED9994DE994C4CA159D98D6232FD0E3A63D4C4FD0A410D511D79C4AB8DE",
+    "sha256":  "57DBFCFAA505ED50CF60A1C57F8C75C66EF2DD97C018F8EF7B64C4282D15716A",
     "mandatory":  true,
     "notes":  "FIXED SOMETHINGS"
 }
