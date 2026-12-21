@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.68",
+    "version":  "1.0.70",
     "url":  "https://github.com/elqorsan1/GameRangerIPMonitor.exe/releases/latest/download/GameRangerIPMonitor.exe",
-    "sha256":  "38b83b01497c47ade0a4eb2296d650a63f47e4dd222f8fdfb0c9dffd73fd47c3",
+    "sha256":  "4D5FF5F7ABBBC27DF7180A3C9599251549CF2E80779DFFDF1AE421A2051C5872",
     "mandatory":  true,
-    "notes":  "The table now fills when the app is opened while already inside a room."
+    "notes":  "Fixed some things"
 }
